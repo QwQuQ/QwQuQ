@@ -1,16 +1,27 @@
-## Hi there 👋
+![](https://cdn.luogu.com.cn/upload/usericon/78319.png)
 
-<!--
-**QwQuQ/QwQuQ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**ハジメテノオト**
 
-Here are some ideas to get you started:
+最初的声音，又会在哪里呢？
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**歌に形はないけれど**
+
+虽然歌声无形，但是我还是用最初的声音要告诉世界，Tell Your World
+
+**SPiCa**
+
+与初音，一起飞过五帝一吧，请照耀我哟
+
+**千本桜**
+
+千本之樱融入夜中，钢铁牢笼中不散的筵席。
+
+**私の世界**
+
+只要歌唱的话，谁都可以做到的吧
+
+**嘘つきのパレード**
+
+说谎者的游行，那就证明来看看吧~
+
+# *#DEFINE RP 0X7FFFFFFF*
